@@ -1,0 +1,52 @@
+body {
+  background: #e0e0e0;
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  /* background-color: #2ca0a0; */
+}
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.calculator {
+  display: grid;
+  grid-template-columns: 60px 60px 60px 60px;
+  grid-template-rows: 70px 50px 50px 50px 50px;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  background: #e0e0e0;
+  box-shadow: 6px 6px 12px #bebebe, -6px -6px 12px #ffffff;
+}
+#display {
+  grid-column-start: 1;
+  grid-column-end: 5;
+  text-align: right;
+  font-size: xx-large;
+  border-radius: 10px;
+  border: none;
+  color: black;
+  padding: 10px;
+  box-shadow: 6px 6px 12px #bebebe, -6px -6px 12px #ffffff;
+}
+
+.buttons {
+  border-radius: 10px;
+  transition: 0.5s ease-out;
+  background: #e0e0e0;
+  border: none;
+  cursor: pointer;
+  /* utha hua effect */
+  box-shadow: 6px 6px 12px #bebebe, -6px -6px 12px #ffffff;
+}
+.buttons:hover {
+  transition: background-color 0.5s ease;
+  box-shadow: 10px 10px 20px #bebebe, -10px -10px 20px #ffffff;
+}
+.buttons:active {
+  /* dabne ka effect */
+  box-shadow: inset 4px 4px 8px #bebebe, inset -4px -4px 8px #ffffff;
+}

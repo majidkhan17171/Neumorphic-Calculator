@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neumorphic-calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <input type="text" id="display" disabled />
+        <button class="buttons" onclick="inputValue('1')">1</button>
+        <button class="buttons" onclick="inputValue('2')">2</button>
+        <button class="buttons" onclick="inputValue('3')">3</button>
+        <button class="buttons" id="operator" onclick="inputValue('+')">
+          +
+        </button>
+
+        <button class="buttons" onclick="inputValue('4')">4</button>
+        <button class="buttons" onclick="inputValue('5')">5</button>
+        <button class="buttons" onclick="inputValue('6')">6</button>
+        <button class="buttons" id="operator" onclick="inputValue('-')">
+          -
+        </button>
+
+        <button class="buttons" onclick="inputValue('7')">7</button>
+        <button class="buttons" onclick="inputValue('8')">8</button>
+        <button class="buttons" onclick="inputValue('9')">9</button>
+        <button class="buttons" id="operator" onclick="inputValue('/')">
+          /
+        </button>
+
+        <button class="buttons" id="clean" onclick="calculate()">=</button>
+        <button class="buttons" id="equal" onclick="clearDisplay()">C</button>
+        <button class="buttons" id="dot" onclick="inputValue('.')">.</button>
+        <button class="buttons" onclick="inputValue('*')">x</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
